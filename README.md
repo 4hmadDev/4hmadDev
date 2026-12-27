@@ -20,7 +20,7 @@
 
 | Role | Company | When | Work |
 |:--|:--|:--|:--|
-| **AI Intern** | Arfa Karim Technology Incubator | Present | AI and machine learning projects in Python |
+<!-- | **AI Intern** | Arfa Karim Technology Incubator | Present | AI and machine learning projects in Python | -->
 | **Data Science Intern** | Decode Labs | Oct 2026 | Cleaned, queried and visualised a 1,200-order sales dataset |
 | **Python Developer Intern** | CodeAlpha | Sep 2026 | Built a [chatbot](https://github.com/4hmadDev/CodeAlpha_Chatbot), a [stock portfolio calculator](https://github.com/4hmadDev/CodeAlpha_StockMarket) and a [Hangman game](https://github.com/4hmadDev/CodeAlpha_HangmanGame) |
 
