@@ -22,15 +22,7 @@
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,sklearn,c,cpp,java,html,css,mysql,git,github" alt="Python, scikit-learn, C, C++, Java, HTML, CSS, MySQL, Git, GitHub">
-</p>
-
-<p>
-  <img src="./assets/pandas.svg" height="42" alt="Pandas">
-  <img src="./assets/numpy.svg" height="42" alt="NumPy">
-  <img src="./assets/matplotlib.svg" height="42" alt="Matplotlib">
-  <img src="./assets/ml.svg" height="42" alt="Machine Learning">
-  <img src="./assets/prompt.svg" height="42" alt="Prompt Engineering">
+  <img src="./assets/tech-stack.svg" width="520" alt="Python, scikit-learn, pandas, NumPy, Matplotlib, machine learning, prompt engineering, MongoDB, MySQL, C, C++, Java, HTML, CSS, Git, GitHub">
 </p>
 
 ### 🚀 Featured Projects
