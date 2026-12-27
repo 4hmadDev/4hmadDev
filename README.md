@@ -22,7 +22,7 @@
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="./assets/tech-stack.svg" width="520" alt="Python, scikit-learn, pandas, NumPy, Matplotlib, machine learning, prompt engineering, MongoDB, MySQL, C, C++, Java, HTML, CSS, Git, GitHub">
+  <img src="./assets/tech-stack.svg" width="520" alt="Python, scikit-learn, pandas, NumPy, Matplotlib, machine learning, prompt engineering,MongoDB, MySQL, C, C++, Java, HTML, CSS, Git, GitHub">
 </p>
 
 ### 🚀 Featured Projects
