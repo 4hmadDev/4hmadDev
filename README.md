@@ -12,8 +12,6 @@
 <p align="center">
   <a href="https://ahmadarfeen.site"><img src="./assets/portfolio.svg" height="42" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/ahmadarfeen/"><img src="./assets/linkedin.svg" height="42" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/4hmadx._/"><img src="./assets/instagram.svg" height="42" alt="Instagram"></a>
-  <a href="https://www.youtube.com/@4hmad_83"><img src="./assets/youtube.svg" height="42" alt="YouTube"></a>
 </p>
 
 ## Experience
